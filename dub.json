@@ -1,0 +1,9 @@
+{
+	"description": "a memory usage display utility written in D. inspired by free.",
+	"license": "MIT",
+	"authors": [
+		"abutalebco"
+	],
+	"copyright": "Copyright © 2026, abutalebco",
+	"name": "freed"
+}

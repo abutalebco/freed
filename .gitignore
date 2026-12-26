@@ -1,0 +1,17 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/freed
+freed.so
+freed.dylib
+freed.dll
+libfreed.a
+freed.a
+freed.lib
+freed-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
